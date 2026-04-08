@@ -14,6 +14,10 @@ Deploy gratuito:
     3. Compartilhe o link com os acionistas
 """
 
+pip install streamlit
+pip install pandas
+pip instal plotly
+
 import streamlit as st
 import pandas as pd
 import plotly.graph_objects as go
